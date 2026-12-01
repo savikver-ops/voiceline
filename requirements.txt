@@ -1,0 +1,6 @@
+faster-whisper==1.2.1
+huggingface-hub>=2.5,<3
+av==16.1.0
+Pillow>=11,<14
+sounddevice==0.5.3
+comtypes>=1.4,<2

@@ -1,0 +1,9 @@
+.venv/
+.dictation-data/
+__pycache__/
+*.py[cod]
+*.log
+VoiceLine-Setup.cmd
+Dictation-Setup.cmd
+AGENTS.md
+PROJECT-SUMMARY.md
